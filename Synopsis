@@ -1,0 +1,42 @@
+    SAUCEDEMO SELENIUM PROJECT SYNOPSIS
+
+Project Title: 
+Saucedemo – Web Application Automation Testing using Selenium & TestNG
+
+Objective: 
+•	Automate repetitive test cases to save time and reduce human error.
+•	Validate login functionality, product selection, and checkout process.
+•	Perform cross browser testing to ensure compatibility.
+•	Integrate with TestNG for structured test execution and reporting.
+•	Showcase modular test design using Page Object Model (POM).
+
+Scope:
+•	Covers functional testing of core features.
+•	 Runs on a single browser (Chrome).
+•	Uses Maven for dependency management.
+•	Designed for beginners to understand Selenium basics.
+
+Tools & Technologies
+•	Language: Java
+•	Automation Tool: Selenium WebDriver
+•	Test Framework: TestNG
+•	Build Tool: Maven
+•	Browser: Chrome
+
+ Methodology
+1.	Setup Selenium and TestNG in Eclipse.
+2.	Write modular test cases for login, product selection, and checkout.
+3.	Execute tests and validate results.
+4.	Generate reports using TestNG.
+
+Expected Outcome
+•	Automated test scripts for Saucedemo.
+•	Faster validation of core features.
+•	Clear reports showing pass/fail status.
+
+Conclusion
+This simple Selenium project highlights how automation can replace repetitive manual testing. It serves as a foundation for learning Selenium and can be extended to more complex scenarios.
+
+
+
+
